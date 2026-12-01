@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102a2a">
+<meta name="description" content="Discover trusted services, talented professionals and opportunities. Find the right people to make it happen with Outcome.">
+<title>Outcome — Find the people who make it happen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="announcement">A better way to get things done <span>Discover. Connect. Achieve.</span></div>
+<header class="site-header">
+ <a class="brand" href="#" aria-label="Outcome home"><span class="brand-mark">o</span><span>outcome<span class="brand-dot">.</span></span></a>
+ <nav class="main-nav" aria-label="Main navigation"><a href="#explore">Explore</a><a href="#how">How it works</a><a href="#providers">For providers</a></nav>
+ <div class="header-actions"><button class="text-btn" data-action="signin">Sign in</button><button class="btn btn-dark btn-small" data-action="join">Join Outcome <span>↗</span></button><button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button></div>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-copy">
+  <div class="eyebrow"><span class="pulse"></span> THE MARKETPLACE FOR WHAT'S NEXT</div>
+  <h1>Big plans.<br><em>Right people.</em><br>Real outcomes.</h1>
+  <p class="hero-lead">Whatever you're looking to make happen, discover the people, services and opportunities that can take you there.</p>
+  <form class="search-bar" id="searchForm"><span class="search-icon">⌕</span><input id="searchInput" aria-label="Search marketplace" placeholder="What are you looking to get done?" autocomplete="off"><select id="locationSelect" aria-label="Location"><option value="">Anywhere</option><option>Addis Ababa</option><option>Ethiopia</option><option>Online</option></select><button class="search-submit" type="submit">Search <span>↗</span></button></form>
+  <div class="popular"><span>Popular:</span><button data-search="Travel">Travel</button><button data-search="Design">Design</button><button data-search="Education">Education</button><button data-search="Events">Events</button></div>
+ </div>
+ <div class="hero-art">
+  <div class="hero-image"></div><div class="image-note"><span class="note-icon">✳</span><div><b>Make your next move</b><small>Find your people. Find your way.</small></div></div>
+  <div class="floating-stat"><strong>One place.</strong><span>Endless possibilities.</span></div>
+  <div class="hero-orbit"></div>
+ </div>
+ <div class="hero-bottom"><span>BUILT AROUND YOUR AMBITION</span><span>01 — DISCOVER WHAT'S POSSIBLE</span></div>
+</section>
+<section class="category-section section-wrap" id="explore">
+ <div class="section-heading"><div><div class="eyebrow">EXPLORE THE MARKETPLACE</div><h2>What are you making happen?</h2></div><a class="arrow-link" href="#listings">Explore everything <span>↗</span></a></div>
+ <div class="category-grid">
+  <button class="category-card cat-travel" data-category="Travel"><span class="cat-symbol">✈</span><span><b>Travel & stays</b><small>Places, trips and experiences</small></span><i>↗</i></button>
+  <button class="category-card cat-business" data-category="Business"><span class="cat-symbol">◈</span><span><b>Business & work</b><small>Build, grow and get support</small></span><i>↗</i></button>
+  <button class="category-card cat-learning" data-category="Education"><span class="cat-symbol">⌑</span><span><b>Education</b><small>Learn, study and advance</small></span><i>↗</i></button>
+  <button class="category-card cat-events" data-category="Events"><span class="cat-symbol">✳</span><span><b>Events & celebrations</b><small>Bring people together</small></span><i>↗</i></button>
+  <button class="category-card cat-creative" data-category="Creative"><span class="cat-symbol">✎</span><span><b>Creative & digital</b><small>Ideas, design and technology</small></span><i>↗</i></button>
+  <button class="category-card cat-home" data-category="Home"><span class="cat-symbol">⌂</span><span><b>Home & lifestyle</b><small>Make everyday life easier</small></span><i>↗</i></button>
+ </div>
+</section>
+<section class="featured-section" id="listings">
+ <div class="section-wrap">
+  <div class="section-heading"><div><div class="eyebrow">A PLACE TO START</div><h2>Discover what's possible.</h2><p class="section-intro">Explore example offerings and imagine what you could find here.</p></div><div class="filter-row"><button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Services">Services</button><button class="filter" data-filter="Experiences">Experiences</button><button class="filter" data-filter="Professionals">Professionals</button></div></div>
+  <div class="listing-grid" id="listingGrid">
+   <article class="listing-card" data-kind="Services" data-terms="brand identity creative design"><div class="listing-image listing-one"><span class="listing-tag">CREATIVE</span><span class="save" aria-label="Save listing">♡</span></div><div class="listing-info"><div class="seller-line"><span class="avatar av-one">S</span><span>Studio North <small>Creative studio</small></span><span class="rating">★ 4.9</span></div><h3>Brand identity that tells your story</h3><div class="listing-foot"><span>From <b>$180</b></span><span>Design & strategy</span></div></div></article>
+   <article class="listing-card" data-kind="Experiences" data-terms="travel tour ethiopia experience"><div class="listing-image listing-two"><span class="listing-tag">EXPERIENCE</span><span class="save" aria-label="Save listing">♡</span></div><div class="listing-info"><div class="seller-line"><span class="avatar av-two">A</span><span>Abyssinia Journeys <small>Local travel team</small></span><span class="rating">★ 5.0</span></div><h3>Discover the highlands with a local guide</h3><div class="listing-foot"><span>From <b>$65</b></span><span>Travel & culture</span></div></div></article>
+   <article class="listing-card" data-kind="Professionals" data-terms="business website technology developer"><div class="listing-image listing-three"><span class="listing-tag">PROFESSIONAL</span><span class="save" aria-label="Save listing">♡</span></div><div class="listing-info"><div class="seller-line"><span class="avatar av-three">M</span><span>Meron T. <small>Web developer</small></span><span class="rating">★ 4.8</span></div><h3>Turn your idea into a working website</h3><div class="listing-foot"><span>From <b>$250</b></span><span>Digital services</span></div></div></article>
+  </div>
+  <p class="demo-note">Preview listings shown for design demonstration. Provider profiles, prices and availability are illustrative, not verified offers.</p>
+ </div>
+</section>
+<section class="how-section section-wrap" id="how">
+ <div class="how-intro"><div class="eyebrow">SIMPLE BY DESIGN</div><h2>Your next chapter starts with a connection.</h2><p>Outcome brings discovery and people together, so turning an idea into action feels a little less complicated.</p><a class="arrow-link" href="#explore">Start exploring <span>↗</span></a></div>
+ <div class="steps"><div class="step"><span>01</span><div><h3>Explore</h3><p>Search services, professionals and experiences that match what you have in mind.</p></div><b>⌕</b></div><div class="step"><span>02</span><div><h3>Connect</h3><p>Compare options, learn about providers and reach out with your requirements.</p></div><b>↗</b></div><div class="step"><span>03</span><div><h3>Make it happen</h3><p>Agree on the details and move forward with the right people beside you.</p></div><b>✳</b></div></div>
+</section>
+<section class="provider-cta" id="providers"><div class="provider-inner"><div><div class="eyebrow light">FOR PEOPLE WHO MAKE THINGS HAPPEN</div><h2>Your work deserves<br>a wider audience.</h2><p>Bring your services, expertise or experiences to a marketplace built around meaningful connections.</p><button class="btn btn-light" data-action="provider">Become a provider <span>↗</span></button></div><div class="provider-art"><div class="provider-circle">MAKE<br><i>it</i><br>HAPPEN.</div><span class="provider-caption">YOUR NEXT CUSTOMER IS OUT THERE.</span></div></div></section>
+<section class="newsletter section-wrap"><div><div class="eyebrow">A LITTLE INSPIRATION</div><h2>Good things start<br>with a possibility.</h2></div><form id="newsletterForm"><label for="emailInput">Get updates as the marketplace grows.</label><div class="email-field"><input id="emailInput" type="email" required placeholder="Your email address"><button type="submit" aria-label="Subscribe">↗</button></div><small id="newsletterMessage">No spam. Just useful updates.</small></form></section>
+</main>
+<footer class="footer"><a class="brand brand-footer" href="#"><span class="brand-mark">o</span><span>outcome<span class="brand-dot">.</span></span></a><span>Make your next move count.</span><div><a href="#explore">Explore</a><a href="#how">How it works</a><a href="#providers">Become a provider</a></div><small>© <span id="year"></span> Outcome. Built for what comes next.</small></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>
